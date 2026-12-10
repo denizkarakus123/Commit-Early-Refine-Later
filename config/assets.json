@@ -1,0 +1,275 @@
+{
+  "arc": {
+    "checkpoint": {
+      "repo": "alphaXiv/trm-model-arc-agi-1",
+      "revision": "35086bafb9f8195459ccbba65d630b4ac94af1de",
+      "file": "step_259320_arc_ag1_attn_type_h3l4",
+      "sha256": "98ec606e68ac1448bdd60c3dcbca9666f3d183b8debde46f33b202f32db273a1"
+    },
+    "inputs": {
+      "train": [
+        {
+          "path": "data/arc1concept-aug-1000/probe_train_subset_128/all__group_indices.npy",
+          "bytes": 336,
+          "sha256": "ecdd3ecfd9101c71400c1641cb884aa3e697fd4143fb859ab89e163f61675c4a"
+        },
+        {
+          "path": "data/arc1concept-aug-1000/probe_train_subset_128/all__inputs.npy",
+          "bytes": 38197028,
+          "sha256": "9263cd13fe07cef200f4347a55afa2a6ba8e9236e7bd06b6847412cc22307362"
+        },
+        {
+          "path": "data/arc1concept-aug-1000/probe_train_subset_128/all__labels.npy",
+          "bytes": 38197028,
+          "sha256": "52adafbb23f0b7f3efefe2212f319eacb59a445122214934bed0a482dbf73649"
+        },
+        {
+          "path": "data/arc1concept-aug-1000/probe_train_subset_128/all__puzzle_identifiers.npy",
+          "bytes": 161412,
+          "sha256": "002eda7f21d995444f0ff6af82262a59942bdd29c1df338e6116e2eea0288908"
+        },
+        {
+          "path": "data/arc1concept-aug-1000/probe_train_subset_128/all__puzzle_indices.npy",
+          "bytes": 322704,
+          "sha256": "2aea6ed626c24ce873466eb1a8a199721892afa54a36bec390a10f3edf93fb7d"
+        }
+      ],
+      "test": [
+        {
+          "path": "data/arc1concept-aug-1000/probe_test_subset_128/all__group_indices.npy",
+          "bytes": 128,
+          "sha256": "040ce28f7590a34af85fbdb8115c90c9a0529a73b047533889c859c2f2c6e627"
+        },
+        {
+          "path": "data/arc1concept-aug-1000/probe_test_subset_128/all__inputs.npy",
+          "bytes": 9410528,
+          "sha256": "5d1ed2ed8d108a16450aa4996e2beb58664bcba9484728b22e91367ccbf27dbf"
+        },
+        {
+          "path": "data/arc1concept-aug-1000/probe_test_subset_128/all__labels.npy",
+          "bytes": 9410528,
+          "sha256": "89c40d3a28b093236d93c68d6637d1de29ba1eec9ab8333275fd2920672e83df"
+        },
+        {
+          "path": "data/arc1concept-aug-1000/probe_test_subset_128/all__puzzle_identifiers.npy",
+          "bytes": 40928,
+          "sha256": "b4056a308710992939fadfb6f3bc6b0247e5169ca6a984660812094409b1161b"
+        },
+        {
+          "path": "data/arc1concept-aug-1000/probe_test_subset_128/all__puzzle_indices.npy",
+          "bytes": 81736,
+          "sha256": "0a4317d7d2bd51c456880dca9591a68ca9cb4e6d692de3f93cbaf216329634f6"
+        }
+      ],
+      "identifiers": {
+        "path": "data/arc1concept-aug-1000/identifiers.json",
+        "bytes": 26852098,
+        "sha256": "9f42efad9afc8796ba45dafa973e19484bc7d9006a847eba632453ff397b1ac9"
+      },
+      "balanced held-out indices": {
+        "path": "data/arc1concept-aug-1000/probe_test_balanced_indices.npy",
+        "bytes": 38176,
+        "sha256": "b88e474a089cb15f7f10f26d9c4e2908dc7d759136757d668b039decceca1491"
+      },
+      "historical train outer": {
+        "path": "data/arc1concept-aug-1000/probe_train_latents.npz",
+        "bytes": 1193509164,
+        "sha256": "7be0c45a16ad605a75b828b790a908cc5af35143551d557e53872b8a4be7104d"
+      },
+      "historical held-out outer, balanced": {
+        "path": "data/arc1concept-aug-1000/probe_test_balanced_latents.npz",
+        "bytes": 133508645,
+        "sha256": "43804475f8210506debba9d2a9d7e06fbd07b115c7eb99e0b9959f7cf10f7d53"
+      },
+      "post-update train outer": {
+        "path": "data/arc1concept-aug-1000/probe_train_latents_post.npz",
+        "bytes": 1269087723,
+        "sha256": "1d4bb97548bc6e1e151feb1f0cd2e4edb42e1065351a701487194dda3332d7b4"
+      },
+      "post-update held-out outer": {
+        "path": "data/arc1concept-aug-1000/probe_test_latents_post.npz",
+        "bytes": 312692704,
+        "sha256": "034376f3d1d5587f5c9300facdf90149fab5f0899e30b74c50f82ad7a360e3f7"
+      },
+      "post-update held-out outer, balanced": {
+        "path": "data/arc1concept-aug-1000/probe_test_balanced_latents_post.npz",
+        "bytes": 141949911,
+        "sha256": "087cbfe9f752b27732f790a0a39e0b59d57cd8d2cb6bb8f55bf739b52c7bd4d7"
+      },
+      "train inner": {
+        "path": "data/arc1concept-aug-1000/probe_train_inner_latents.npz",
+        "bytes": 842581845,
+        "sha256": "6c8b8b300cb2747651af6dd8c277718cca8499fb9ef70fd4e36201a1f84f0e43"
+      },
+      "held-out inner, balanced": {
+        "path": "data/arc1concept-aug-1000/probe_test_inner_balanced_latents.npz",
+        "bytes": 94436102,
+        "sha256": "394fe210a0bf477fcfce316c62bc5b5b18a4dd32e5730d648bbef399bd4dcb64"
+      }
+    },
+    "raw": [
+      {
+        "path": "raw/arc/arc-agi_training_challenges.json",
+        "url": "https://raw.githubusercontent.com/SamsungSAILMontreal/TinyRecursiveModels/main/kaggle/combined/arc-agi_training_challenges.json",
+        "bytes": 1269733,
+        "sha256": "5b02a4753e9088134744d952b048a03f6f23abf4eb6c04e3f27822cf3d439634"
+      },
+      {
+        "path": "raw/arc/arc-agi_training_solutions.json",
+        "url": "https://raw.githubusercontent.com/SamsungSAILMontreal/TinyRecursiveModels/main/kaggle/combined/arc-agi_training_solutions.json",
+        "bytes": 184616,
+        "sha256": "47212ad04ef4211221ac6141cba8c8d425e20e90da90ace575ef286c5f992534"
+      },
+      {
+        "path": "raw/arc/arc-agi_evaluation_challenges.json",
+        "url": "https://raw.githubusercontent.com/SamsungSAILMontreal/TinyRecursiveModels/main/kaggle/combined/arc-agi_evaluation_challenges.json",
+        "bytes": 2062906,
+        "sha256": "2b05f8f7d33b73fdbefd69914c399e9409d1949c7f16aabc78e677443a64b208"
+      },
+      {
+        "path": "raw/arc/arc-agi_evaluation_solutions.json",
+        "url": "https://raw.githubusercontent.com/SamsungSAILMontreal/TinyRecursiveModels/main/kaggle/combined/arc-agi_evaluation_solutions.json",
+        "bytes": 312989,
+        "sha256": "629622b0eecf42c6cb4da628955ef76ec43214f0d00081f8cf63082ade496c52"
+      },
+      {
+        "path": "raw/arc/arc-agi_concept_challenges.json",
+        "url": "https://raw.githubusercontent.com/SamsungSAILMontreal/TinyRecursiveModels/main/kaggle/combined/arc-agi_concept_challenges.json",
+        "bytes": 804217,
+        "sha256": "4e60bd1de956c2519c3236ba9f2c352c971d5971bfc568ceafa716dd9b1a91fd"
+      },
+      {
+        "path": "raw/arc/arc-agi_concept_solutions.json",
+        "url": "https://raw.githubusercontent.com/SamsungSAILMontreal/TinyRecursiveModels/main/kaggle/combined/arc-agi_concept_solutions.json",
+        "bytes": 209979,
+        "sha256": "3ec5e95e416e49c85dac28475fc5b73f6998d13b7e91ff0219eee48881c327ee"
+      }
+    ]
+  },
+  "sudoku": {
+    "checkpoint": {
+      "repo": "alphaXiv/trm-model-sudoku",
+      "revision": "3b85a564b4396a717ff2bf31e972298075784017",
+      "file": "step_32550_sudoku_50k_epoch_attn_type",
+      "sha256": "d3188bcafa0caf9affb1c2eae4af850fb41f07c1379b4f942b3be7fa6151075a"
+    },
+    "inputs": {
+      "train": [
+        {
+          "path": "data/sudoku-extreme-1k-aug-1000/probe_train_from_test_20000/all__group_indices.npy",
+          "bytes": 80132,
+          "sha256": "5b638ab64e954f7c460a89f7ac92692c10707b3d0ae0a7bc3ff14728d65256bc"
+        },
+        {
+          "path": "data/sudoku-extreme-1k-aug-1000/probe_train_from_test_20000/all__inputs.npy",
+          "bytes": 1620128,
+          "sha256": "31d97fe089b6f128f6f8371cf173d67c590a90890ee9595a9a9cbab4b5ffeac9"
+        },
+        {
+          "path": "data/sudoku-extreme-1k-aug-1000/probe_train_from_test_20000/all__labels.npy",
+          "bytes": 1620128,
+          "sha256": "43d08a9cd71b39407a0990458c9faefdb079b6eb974fab5612beed694ebcc43c"
+        },
+        {
+          "path": "data/sudoku-extreme-1k-aug-1000/probe_train_from_test_20000/all__puzzle_identifiers.npy",
+          "bytes": 80128,
+          "sha256": "8376397e35b999182f53ff373b2d55f4a9678ee4af328d80b69dad065803f664"
+        },
+        {
+          "path": "data/sudoku-extreme-1k-aug-1000/probe_train_from_test_20000/all__puzzle_indices.npy",
+          "bytes": 80132,
+          "sha256": "5b638ab64e954f7c460a89f7ac92692c10707b3d0ae0a7bc3ff14728d65256bc"
+        },
+        {
+          "path": "data/sudoku-extreme-1k-aug-1000/probe_train_from_test_20000/dataset.json",
+          "bytes": 216,
+          "sha256": "8add3e9f014595234b812002ba53c3d7067ea571ae5560db260f34615ddb52e3"
+        }
+      ],
+      "test": [
+        {
+          "path": "data/sudoku-extreme-1k-aug-1000/probe_test_from_test_20000/all__group_indices.npy",
+          "bytes": 80132,
+          "sha256": "5b638ab64e954f7c460a89f7ac92692c10707b3d0ae0a7bc3ff14728d65256bc"
+        },
+        {
+          "path": "data/sudoku-extreme-1k-aug-1000/probe_test_from_test_20000/all__inputs.npy",
+          "bytes": 1620128,
+          "sha256": "4aa953e7fc9c9317702759bea3133f7952f0b8676e8732bed98a84f7ef55e01d"
+        },
+        {
+          "path": "data/sudoku-extreme-1k-aug-1000/probe_test_from_test_20000/all__labels.npy",
+          "bytes": 1620128,
+          "sha256": "e4ed95cf767f2802ad7338450d1ba8267c4ea7ed75f53fa65ab5de9435e53334"
+        },
+        {
+          "path": "data/sudoku-extreme-1k-aug-1000/probe_test_from_test_20000/all__puzzle_identifiers.npy",
+          "bytes": 80128,
+          "sha256": "8376397e35b999182f53ff373b2d55f4a9678ee4af328d80b69dad065803f664"
+        },
+        {
+          "path": "data/sudoku-extreme-1k-aug-1000/probe_test_from_test_20000/all__puzzle_indices.npy",
+          "bytes": 80132,
+          "sha256": "5b638ab64e954f7c460a89f7ac92692c10707b3d0ae0a7bc3ff14728d65256bc"
+        },
+        {
+          "path": "data/sudoku-extreme-1k-aug-1000/probe_test_from_test_20000/dataset.json",
+          "bytes": 216,
+          "sha256": "8add3e9f014595234b812002ba53c3d7067ea571ae5560db260f34615ddb52e3"
+        }
+      ],
+      "identifiers": {
+        "path": "data/sudoku-extreme-1k-aug-1000/identifiers.json",
+        "bytes": 11,
+        "sha256": "55b844f3f061906c654510cc0c4a5834e4d336540c74a68576211b20fa5f0bea"
+      },
+      "balanced held-out indices": {
+        "path": "data/sudoku-extreme-1k-aug-1000/probe_test_balanced_indices.npy",
+        "bytes": 97472,
+        "sha256": "cb001942cdbda95c6b0c1c52a2bafe764eb1d8ab4f455ad0efd6a795023bb94e"
+      },
+      "historical train outer": {
+        "path": "data/sudoku-extreme-1k-aug-1000/probe_train_latents.npz",
+        "bytes": 565961834,
+        "sha256": "cf381fe14f578153984363d3cef67ce5223e938b66ef6415aef3b508a3e82907"
+      },
+      "historical held-out outer, balanced": {
+        "path": "data/sudoku-extreme-1k-aug-1000/probe_test_balanced_latents.npz",
+        "bytes": 344126605,
+        "sha256": "01f58b04e3fe3b7daea4b183db0feee3f16709245c943dcb3d8a35be0d110a15"
+      },
+      "post-update train outer": {
+        "path": "data/sudoku-extreme-1k-aug-1000/probe_train_latents_post.npz",
+        "bytes": 601891306,
+        "sha256": "463c540470a42026dc31ef6514ce6449bf094bacca72bce5218f6b04a40a8efd"
+      },
+      "post-update held-out outer": {
+        "path": "data/sudoku-extreme-1k-aug-1000/probe_test_latents_post.npz",
+        "bytes": 601870560,
+        "sha256": "94f523ad2dacbcdb33d9f87ef2e5691623de7c6bc3959a89e730438e8cc8c9c1"
+      },
+      "post-update held-out outer, balanced": {
+        "path": "data/sudoku-extreme-1k-aug-1000/probe_test_balanced_latents_post.npz",
+        "bytes": 366041393,
+        "sha256": "808f17f0f11a9643ffda32c630d72403934ea3ae909599003250770c6adf3d78"
+      },
+      "train inner": {
+        "path": "data/sudoku-extreme-1k-aug-1000/probe_train_inner_latents.npz",
+        "bytes": 399897138,
+        "sha256": "296cc233098e89be05c2dd3144232e9cdb1337bba2c6536e5c40e65900737162"
+      },
+      "held-out inner, balanced": {
+        "path": "data/sudoku-extreme-1k-aug-1000/probe_test_inner_balanced_latents.npz",
+        "bytes": 243292037,
+        "sha256": "cb6ccdde8dd29e9f7c937945aa9d9dc83bb95c917b77ee63652cf88c61ab9db6"
+      }
+    },
+    "raw": [
+      {
+        "path": "raw/sudoku/test.csv",
+        "url": "https://huggingface.co/datasets/sapientinc/sudoku-extreme/resolve/58942f96baeb572ca3127e2a9e9c70f330783d6b/test.csv",
+        "sha256": "a2fd52aea23d331d5b4ee723c856236e838a9fb9a70e66f4e0e0cf26c338c6a8"
+      }
+    ]
+  }
+}

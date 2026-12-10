@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trm-probes"
+version = "0.1.0"
+description = "Reproduction code for Commit Early, Refine Later? Probing Recursive Reasoning in TRM"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy", "matplotlib"]
+
+[project.optional-dependencies]
+experiments = [
+    "torch>=2.0", "scikit-learn", "scipy", "einops", "tqdm", "pydantic>=2.0",
+    "huggingface-hub", "argdantic", "threadpoolctl",
+]
+
+[project.scripts]
+trm-probes = "trm_probes.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+trm = ["LICENSE"]
+
