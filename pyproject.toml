@@ -12,7 +12,7 @@ dependencies = ["numpy", "matplotlib"]
 
 [project.optional-dependencies]
 experiments = [
-    "torch>=2.0", "scikit-learn", "scipy", "einops", "tqdm", "pydantic>=2.0",
+    "torch>=2.1", "scikit-learn", "scipy", "einops", "tqdm", "pydantic>=2.0",
     "huggingface-hub", "argdantic", "threadpoolctl",
 ]
 

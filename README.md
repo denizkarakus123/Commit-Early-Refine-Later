@@ -8,11 +8,13 @@ This repository contains the code for probing Tiny Recursive Models on ARC-AGI-1
 
 ## Install
 
-From the repository root, use Python 3.10 or later. A CUDA GPU with bfloat16 support matches the paper's training setup.
+From the repository root, use Python 3.10 or later.
 
 ```bash
 python -m pip install -e ".[experiments]"
 ```
+
+To match the paper's GPU setup, install a CUDA-enabled PyTorch build for your system and use a GPU with bfloat16 support. Check GPU access with `python -c "import torch; print(torch.cuda.is_available())"`. [PyTorch installation guide](https://pytorch.org/get-started/locally/)
 
 ## Run the main experiments
 
